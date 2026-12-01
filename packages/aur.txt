@@ -1,4 +1,5 @@
 bibata-cursor-theme
-libretro-lrps2-git
+lichii-bin
+minecraft-launcher
+obs-backgroundremoval
 yay
-yay-debug
