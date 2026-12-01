@@ -26,8 +26,25 @@
     },
     "clock": {
       "format": "{:%H:%M}",
-      "format-alt": "{:%a %d %b %Y}",
-      "tooltip-format": "<tt><small>{calendar}</small></tt>"
+      "format-alt": "{:%a %d %b}",
+      "tooltip-format": "<tt><small>{calendar}</small></tt>",
+      "calendar": {
+        "mode": "month",
+        "weeks-pos": "right",
+        "on-scroll": 1,
+        "format": {
+          "months":   "<span color='#ffc83d'><b>{}</b></span>",
+          "days":     "<span color='#f5e6c4'>{}</span>",
+          "weeks":    "<span color='#8a7a55'><small>W{}</small></span>",
+          "weekdays": "<span color='#e0a526'><b>{}</b></span>",
+          "today":    "<span bgcolor='#ffc83d' color='#1a1408'><b>{}</b></span>"
+        }
+      },
+      "actions": {
+        "on-click-right": "mode",
+        "on-scroll-up": "shift_up",
+        "on-scroll-down": "shift_down"
+      }
     },
     "pulseaudio": {
       "format": "{icon} {volume}%",
